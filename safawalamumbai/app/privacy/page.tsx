@@ -4,7 +4,7 @@ import SiteFooter from "../SiteFooter";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "How Safawala Mumbai collects, uses and protects the information you share with us.",
-  alternates: { canonical: "https://safawalamumbai.com/privacy" },
+  alternates: { canonical: "https://www.safawalamumbai.com/privacy" },
 };
 
 export default function PrivacyPage() {
@@ -30,7 +30,7 @@ export default function PrivacyPage() {
             <h2>How we store your information</h2>
             <p>Enquiry details are kept only for as long as needed to plan and deliver your event, plus a reasonable period afterward for our own records, after which they are deleted or anonymised.</p>
             <h2>Cookies and tracking</h2>
-            <p>This website does not currently use tracking or advertising cookies. If that changes in future, this policy will be updated to reflect it.</p>
+            <p>If optional Google Analytics is enabled on this website, it loads only after you allow analytics. It uses cookies to measure page visits and clicks to continue to WhatsApp. The analytics event does not include your enquiry details. You can change your choice using Cookie settings. Your browser stores your preference.</p>
             <h2>Sharing with our team</h2>
             <p>We may share your enquiry details with our own on-ground styling artists and coordinators solely to fulfil your booking. We do not share your information with unrelated third parties.</p>
             <h2>Your rights</h2>

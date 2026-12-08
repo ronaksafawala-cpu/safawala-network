@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   title: "Designer Wedding Safa in Mumbai | Groom & Baraati Safa | Safawala",
   description:
     "Explore designer wedding safa in Mumbai for grooms, family, baraat members and wedding guests. Find royal pagdi, traditional safa, Rajasthani & Gujarati styles, kalgi and groom accessories at Safawala.",
-  alternates: { canonical: "https://safawalamumbai.com/" },
+  alternates: { canonical: "https://www.safawalamumbai.com/" },
   openGraph: {
     title: "Wedding Safa Wala in Mumbai",
     description: "Royal safa and pagdi styling for Mumbai weddings.",
-    url: "https://safawalamumbai.com/",
+    url: "https://www.safawalamumbai.com/",
     siteName: "Safawala Mumbai",
     type: "website",
     locale: "en_IN",
@@ -22,9 +22,9 @@ const orgSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "Safawala Mumbai",
-  "image": "https://safawalamumbai.com/og.png",
+  "image": "https://www.safawalamumbai.com/og.png",
   "telephone": "+919725295691",
-  "url": "https://safawalamumbai.com",
+  "url": "https://www.safawalamumbai.com",
   "priceRange": "$$",
   "offers": {
     "@type": "Offer",

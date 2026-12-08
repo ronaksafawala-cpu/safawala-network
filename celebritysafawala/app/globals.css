@@ -255,3 +255,8 @@ footer { background: #fff; color: #1f140f; border-top: 3px solid var(--saffron);
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
 
 .footer-legal { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 16px; }.footer-legal a { color: rgba(17,17,17,.58); font-size: 11px; font-weight: 700; transition: color .2s; }.footer-legal a:hover { color: #b8965b; }
+
+.analytics-preference { margin: 1rem auto; max-width: 70rem; padding: 0 1rem; }
+.analytics-preference div { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .75rem; }
+.analytics-preference button { font: inherit; border: 1px solid currentColor; border-radius: .4rem; padding: .45rem .75rem; cursor: pointer; }
+.analytics-preference a { text-decoration: underline; }

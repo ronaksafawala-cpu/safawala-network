@@ -4,7 +4,7 @@ import SiteFooter from "../SiteFooter";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description: "The terms that apply when you enquire about or book Safawala Mumbai's wedding safa and pagdi styling services.",
-  alternates: { canonical: "https://safawalamumbai.com/terms" },
+  alternates: { canonical: "https://www.safawalamumbai.com/terms" },
 };
 
 export default function TermsPage() {

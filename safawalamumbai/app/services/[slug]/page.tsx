@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: service.title,
     description: truncateDescription(`${service.intro} Check Safawala Mumbai availability for your wedding date.`),
-    alternates: { canonical: `https://safawalamumbai.com/services/${slug}` },
+    alternates: { canonical: `https://www.safawalamumbai.com/services/${slug}` },
   };
 }
 
@@ -34,9 +34,9 @@ export default async function ServicePage({ params }: Props) {
   if (!service) notFound();
   const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: getServiceFaqs(service).map(([name, text]) => ({ "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text } })) };
   const breadcrumbSchema = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://safawalamumbai.com/" },
-    { "@type": "ListItem", position: 2, name: "Services", item: "https://safawalamumbai.com/#services" },
-    { "@type": "ListItem", position: 3, name: service.name, item: `https://safawalamumbai.com/services/${service.slug}` },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.safawalamumbai.com/" },
+    { "@type": "ListItem", position: 2, name: "Services", item: "https://www.safawalamumbai.com/#services" },
+    { "@type": "ListItem", position: 3, name: service.name, item: `https://www.safawalamumbai.com/services/${service.slug}` },
   ] };
   const relatedKeywords = keywordPages.filter((k) => k.serviceSlug === service.slug).slice(0, 60);
   return <>

@@ -65,6 +65,7 @@ export default function HomeClient() {
       `Requirement: ${data.get("requirement")}`,
     ].join("\n");
     window.open(`https://wa.me/919725295691?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+    window.dispatchEvent(new Event("safawala:whatsapp-inquiry"));
   }
 
   return (

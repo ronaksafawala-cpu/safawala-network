@@ -5,7 +5,7 @@ import SiteFooter from "../SiteFooter";
 export const metadata: Metadata = {
   title: "About Safawala Mumbai",
   description: "Professional wedding safa and groom pagdi styling across Mumbai and nearby destinations. Learn how Safawala Mumbai works, from first enquiry to the wedding day.",
-  alternates: { canonical: "https://safawalamumbai.com/about" },
+  alternates: { canonical: "https://www.safawalamumbai.com/about" },
 };
 
 export default function AboutPage() {

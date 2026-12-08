@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { locations, services } from "./site-data";
 import { keywordPages } from "./keyword-data";
 
-const BASE = "https://safawalamumbai.com";
+const BASE = "https://www.safawalamumbai.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const home: MetadataRoute.Sitemap = [

@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
       title: `Wedding Safa Wala in ${location.name} | Groom Pagdi & Baraati Safa`,
       description: `Book a professional wedding safa wala in ${location.name} for groom pagdi, family pagdi and baraati safa tying. On-location service from Safawala Mumbai.`,
-      alternates: { canonical: `https://safawalamumbai.com/${location.slug}` },
+      alternates: { canonical: `https://www.safawalamumbai.com/${location.slug}` },
     };
   }
   const page = keywordPages.find((item) => item.slug === slug);
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
       title: `${page.title}`,
       description: truncateDescription(`${page.intro} Check Safawala Mumbai availability for your wedding date.`),
-      alternates: { canonical: `https://safawalamumbai.com/${slug}` },
+      alternates: { canonical: `https://www.safawalamumbai.com/${slug}` },
     };
   }
   return {};
@@ -47,9 +47,9 @@ export default async function AreaOrKeywordPage({ params }: Props) {
   if (location) {
     const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: location.faq.map(([name, text]) => ({ "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text } })) };
     const breadcrumbSchema = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://safawalamumbai.com/" },
-      { "@type": "ListItem", position: 2, name: "Service areas", item: "https://safawalamumbai.com/#areas" },
-      { "@type": "ListItem", position: 3, name: location.name, item: `https://safawalamumbai.com/${location.slug}` },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.safawalamumbai.com/" },
+      { "@type": "ListItem", position: 2, name: "Service areas", item: "https://www.safawalamumbai.com/#areas" },
+      { "@type": "ListItem", position: 3, name: location.name, item: `https://www.safawalamumbai.com/${location.slug}` },
     ] };
     return <><SeoLandingPage kind="location" location={location} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} /></>;
   }
@@ -57,8 +57,8 @@ export default async function AreaOrKeywordPage({ params }: Props) {
   if (!page) notFound();
   const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: page.faqs.map(([name, text]) => ({ "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text } })) };
   const breadcrumbSchema = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://safawalamumbai.com/" },
-    { "@type": "ListItem", position: 2, name: page.title, item: `https://safawalamumbai.com/${slug}` },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.safawalamumbai.com/" },
+    { "@type": "ListItem", position: 2, name: page.title, item: `https://www.safawalamumbai.com/${slug}` },
   ] };
   return <><KeywordLandingPage page={page} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} /></>;
 }

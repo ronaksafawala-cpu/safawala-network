@@ -6,8 +6,17 @@ import "@fontsource/manrope/600.css";
 import "@fontsource/manrope/700.css";
 import "@fontsource/manrope/800.css";
 import "./globals.css";
+import AnalyticsConsent from "./AnalyticsConsent";
+
+const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? "";
+const googleVerification = process.env.GOOGLE_SITE_VERIFICATION;
+const bingVerification = process.env.BING_SITE_VERIFICATION;
 
 export const metadata: Metadata = {
+  verification: {
+    google: googleVerification,
+    other: bingVerification ? { "msvalidate.01": bingVerification } : undefined,
+  },
   metadataBase: new URL("https://safawalanearme.com"),
   title: { default: "Safawala Near Me", template: "%s | Safawala Near Me" },
   description: "One trusted safa brand, with dedicated local teams for wedding safa and groom pagdi styling across India and beyond.",
@@ -53,5 +62,5 @@ const websiteSchema = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en-IN" suppressHydrationWarning><body suppressHydrationWarning>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} /></body></html>;
+  return <html lang="en-IN" suppressHydrationWarning><body suppressHydrationWarning>{children}{/^G-[A-Z0-9]+$/.test(measurementId) && <AnalyticsConsent measurementId={measurementId} />}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} /></body></html>;
 }
