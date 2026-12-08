@@ -82,7 +82,7 @@ export default function HomeClient() {
         <section className="hero section-shell">
           <div className="hero-copy">
             <p className="eyebrow">Mumbai Wedding Safa Specialists</p>
-            <h1>Royal Safas. Perfectly Styled.</h1>
+            <h1>Wedding Safa and Pagdi Tying in Mumbai</h1>
             <p className="hero-lede">Expert groom pagdi and coordinated baraati safa service, delivered to your hotel, resort or wedding venue across Mumbai.</p>
             <div className="hero-actions"><a className="button primary" href="#quote">Get a free quote</a><a className="text-link" href="#gallery">View real celebrations <span>↗</span></a></div>
             <div className="hero-photo">

@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import HomeClient from "./HomeClient";
 import { internalLocations } from "./site-data";
 
+const title = "Safawala Mumbai | Wedding Safa, Pagdi & Turban Tying";
+const description = "Book on-site wedding safa tying, groom pagdi styling, and matching baraati safas in Mumbai. Share your venue, date, and guest count for a quote.";
+
 export const metadata: Metadata = {
-  title: "Designer Wedding Safa in Mumbai | Groom & Baraati Safa | Safawala",
-  description:
-    "Explore designer wedding safa in Mumbai for grooms, family, baraat members and wedding guests. Find royal pagdi, traditional safa, Rajasthani & Gujarati styles, kalgi and groom accessories at Safawala.",
+  title: { absolute: title },
+  description,
   alternates: { canonical: "https://www.safawalamumbai.com/" },
   openGraph: {
-    title: "Wedding Safa Wala in Mumbai",
-    description: "Royal safa and pagdi styling for Mumbai weddings.",
+    title,
+    description,
     url: "https://www.safawalamumbai.com/",
     siteName: "Safawala Mumbai",
     type: "website",
